@@ -1,0 +1,16 @@
+services:
+  miotto.bankmore.api:
+    image: ${DOCKER_REGISTRY-}miottobankmoreapi
+    depends_on:
+      - bank-db
+    build:
+      context: .
+      dockerfile: Miotto.BankMore.Api/Dockerfile
+      
+  bank-db:
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    ports:
+      - 1434:1433
+    environment:
+      ACCEPT_EULA: Y
+      SA_PASSWORD: bank@123

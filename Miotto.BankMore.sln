@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Miotto.BankMore.Api", "Miotto.BankMore.Api\Miotto.BankMore.Api.csproj", "{37967091-6D3B-4806-A6E6-D88C60D47959}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Miotto.BankMore.Domain", "Miotto.BankMore.Domain\Miotto.BankMore.Domain.csproj", "{F1AAD6DF-0490-4328-88CA-80CDCB44B043}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Miotto.BankMore.Infra", "Miotto.BankMore.Infra\Miotto.BankMore.Infra.csproj", "{2F7AD2FB-CCFE-465D-BD7E-C4283B9885D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Miotto.BankMore.Application", "Miotto.BankMore.Application\Miotto.BankMore.Application.csproj", "{993D3959-5743-4C90-BBDA-A09CF9F5FA9C}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{81DDED9D-158B-E303-5F62-77A2896D2A5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Miotto.BankMore.Tests", "Miotto.BankMore.Tests\Miotto.BankMore.Tests.csproj", "{63CC4E2D-D3F9-469F-ABD3-7D8F23824D78}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{37967091-6D3B-4806-A6E6-D88C60D47959}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37967091-6D3B-4806-A6E6-D88C60D47959}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37967091-6D3B-4806-A6E6-D88C60D47959}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37967091-6D3B-4806-A6E6-D88C60D47959}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1AAD6DF-0490-4328-88CA-80CDCB44B043}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1AAD6DF-0490-4328-88CA-80CDCB44B043}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1AAD6DF-0490-4328-88CA-80CDCB44B043}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1AAD6DF-0490-4328-88CA-80CDCB44B043}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F7AD2FB-CCFE-465D-BD7E-C4283B9885D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F7AD2FB-CCFE-465D-BD7E-C4283B9885D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F7AD2FB-CCFE-465D-BD7E-C4283B9885D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F7AD2FB-CCFE-465D-BD7E-C4283B9885D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{993D3959-5743-4C90-BBDA-A09CF9F5FA9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{993D3959-5743-4C90-BBDA-A09CF9F5FA9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{993D3959-5743-4C90-BBDA-A09CF9F5FA9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{993D3959-5743-4C90-BBDA-A09CF9F5FA9C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{63CC4E2D-D3F9-469F-ABD3-7D8F23824D78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63CC4E2D-D3F9-469F-ABD3-7D8F23824D78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63CC4E2D-D3F9-469F-ABD3-7D8F23824D78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63CC4E2D-D3F9-469F-ABD3-7D8F23824D78}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7800DBA5-7034-4775-95EC-F19D9DF56C8E}
+	EndGlobalSection
+EndGlobal
