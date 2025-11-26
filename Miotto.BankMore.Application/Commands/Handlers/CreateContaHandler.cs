@@ -50,10 +50,10 @@ namespace Miotto.BankMore.Application.Commands.Handlers
                 Response = JsonSerializer.Serialize(conta.Id)
             };
 
-            await _contaRepository.CreateAsync(conta);
+            var result = await _contaRepository.CreateAsync(conta);
             await _idempotenciaRepository.CreateAsync(idempotencia);
 
-            return conta.Id;
+            return result.Id;
         }
     }
 }

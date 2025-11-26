@@ -4,7 +4,7 @@ namespace Miotto.BankMore.Domain.Entities
 {
     public abstract class BaseEntity : IEntity
     {
-        public Guid Id { get; protected set; }
+        public Guid Id { get; set; }
         public bool IsActive { get; set; } = true;
 
         private DateTime? _createAt;

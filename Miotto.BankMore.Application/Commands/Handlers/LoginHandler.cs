@@ -4,6 +4,7 @@ using Miotto.BankMore.Domain;
 using Miotto.BankMore.Domain.Entities;
 using Miotto.BankMore.Domain.Interfaces;
 using Miotto.BankMore.Domain.Interfaces.Repositories;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Miotto.BankMore.Application.Commands.Handlers
 {
@@ -57,7 +58,11 @@ namespace Miotto.BankMore.Application.Commands.Handlers
 
         private async Task<(Usuario?, ContaCorrente?)> TryGetByNumeroConta(string identification)
         {
-            var conta = await _contaRepository.GetByNumeroAsync(Convert.ToInt32(identification));
+            var isValid = int.TryParse(identification, out var numero);
+            if(!isValid)
+                return (null, null);
+
+            var conta = await _contaRepository.GetByNumeroAsync(numero);
 
             if (conta is null)
                 return (null, null);

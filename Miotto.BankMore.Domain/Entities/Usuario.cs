@@ -20,7 +20,7 @@ namespace Miotto.BankMore.Domain.Entities
 
             Nome = nome;
             Cpf = cpfObj;
-            PasswordHash = passwordHash;
+            PasswordHash = pass;
             Salt = salt;
         }
     }
